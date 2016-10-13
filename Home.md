@@ -5,7 +5,7 @@ Through Forgotten realms are wandering various troops of several heroes trying t
 
 ## Authors
 * _396253_  **Koláček, Petr** 
-* _396287_  **Gono, Richard** 
+* _396287_  **Gono, Richard** (github: xgono)
 * _410338_  **Stanko, Peter**  (github: wermington)
 * _410404_  **Zaoral, Peter** (github: pepo48)
 
