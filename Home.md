@@ -11,7 +11,7 @@ Through Forgotten realms are wandering various troops of several heroes trying t
 
 
 # Milestones
-1. Milestone
+### 1. Milestone
 
 * **1st milestone project done:** Mon 31.10. 23:59
 * **1st milestone evaluation submitted:** Thur 3. 11. 15:59
