@@ -19,3 +19,14 @@ Very simplified version - non fork (you can use fork, instead of branch)
 * ``git rebase -i HEAD~NUMBER`` -- this is interactive squash -- you can modify and edit commits
 * ``git push --force origin my_branch`` -- Use with extra caution. Will forcefully rewrite your branch (required after squash - I have no intention to explain why - learn something about how git works and what is commit and it's hash)
 * ``git checkout branch_name`` -- You can switch between branches.
+
+
+---
+
+### Workflow for fork.
+* You will fork original repository.
+* Clone your fork: ``git clone github.com/user/my_fork.git``
+* Add new remote **upstream**: ``git remote add upstream htihub.com/DDTroopsJava/dd-troops.git``
+* For pull from main repository: ``git pull --rebase upstream master``
+* For push to your repository: ``git push origin master``
+* Other things are the same as above, but you have to keep in mind what are you doing and also which remote you wanna use.
