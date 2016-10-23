@@ -2,7 +2,7 @@
 
 Very simplified version - non fork (you can use fork, instead of branch)
 
-### Prerequisites:
+### Informations:
 * Everybody will create it's own branch: ``git checkout -b my_branch``
 * Nobody will push directly to master - **NOBODY!**
 * Everybody creates new pull request and wait until it's approverd. (Best by Wermington)
@@ -11,6 +11,12 @@ Very simplified version - non fork (you can use fork, instead of branch)
 * For each functionality you should create specific pull request. (User, Troop ...) - To keep better track.
 * Use rebase on pull -- no more a lot's of merge commits.
 * Everybody has to update it's branch after new master (need to resolve conflicts)
+* Each pull request have to pass travis build.
+* If there are some functionality, that is not implemented (Example: Unit Tests are testing something that is not implemented yet), comment out that tests.
+* If that functionality has been implemented - remove comments and try to run them.
+* All the flow and task that has to be done will be in [ISSUES](https://github.com/DDTroopsJava/dd-troops/issues).
+* If something is not working create a new issue and assign it to that person who is responsible for that part or just create it and somebody will take it.
+* It is on everybody how much issues they will resolve - but keep in mind, that at the end - everybody should have done same amount of work.
 
 ---
 
