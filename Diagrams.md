@@ -6,4 +6,4 @@
 
 
 ### Class Diagram
-![ClassDiagram](img/ClassDiagram.jpg)
+![ClassDiagram](img/ClassDiagram.png)
