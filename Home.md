@@ -25,5 +25,5 @@ Through Forgotten realms are wandering various troops of several heroes trying t
 
 * **1st milestone project done:** Mon 31.10. 23:59
 * **1st milestone evaluation submitted:** Thur 3. 11. 15:59
-
+* Freeze for first milestone: [1. Milestone Tag](https://github.com/DDTroopsJava/dd-troops/tree/1-milestone)
 
