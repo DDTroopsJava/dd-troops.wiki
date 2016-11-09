@@ -42,8 +42,8 @@
 
 | Method | Endpoint | Descriptions |
 |---|---|---|
-| GET | `/roles/`  |  Get all troops  |
-| GET  | `/roles/{id or name}`  |  Get detail about the roles |
+| GET | `/roles/`  |  Get all roles  |
+| GET  | `/roles/{id or name}`  |  Get detail about the role |
 | GET | `/roles/{id or name}/heroes` | Get heroes that are associated to role |
 | POST | `/roles/`  | Create role |
 | PUT | `/roles/` |  Update role |
